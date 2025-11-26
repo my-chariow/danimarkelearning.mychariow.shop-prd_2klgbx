@@ -1,601 +1,180 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Révèle ton potentiel avec TémaLab | Deviens un créateur digital complet</title>
-  <meta name="description" content="Apprends à créer ton business digital facilement, même sans expérience. Formation complète et accessible à tous." />
-
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800&display=swap" rel="stylesheet">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guide complet de formation sur la fabrication des Craies Scolaires</title>
   <style>
-/* ====== CSS EXACTEMENT COMME DONNÉ ====== */
-:root {
-  --bg: #ffffff;
-  --text: #111111;
-  --muted: #666666;
-  --brand: #1e73be; /* Blue for hero title background feel */
-  --accent: #f5b200; /* Warm accent */
-  --danger: #e53935; /* Red for price/alert */
-  --success: #2e7d32;
-  --card-bg: #ffffff;
-  --border: #e7e7e7;
-  --shadow: 0 6px 20px rgba(0,0,0,0.08);
-  --radius: 14px;
-  --radius-sm: 10px;
-}
-
-* { box-sizing: border-box; }
-html, body {
-  margin: 0;
-  padding: 0;
-  font-family: 'Roboto', system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif;
-  color: var(--text);
-  background: var(--bg);
-}
-
-/* Header */
-.header {
-  position: sticky;
-  top: 0;
-  z-index: 50;
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  align-items: center;
-  gap: 20px;
-  padding: 14px 24px;
-  border-bottom: 1px solid var(--border);
-  background: #fff;
-}
-.header__left { display: flex; align-items: center; gap: 10px; }
-.logo { width: 32px; height: 32px; object-fit: contain; }
-.brand { font-weight: 800; letter-spacing: 0.3px; }
-.header__nav { display: flex; gap: 18px; justify-content: center; }
-.nav-link {
-  text-decoration: none; color: var(--text); font-weight: 500;
-  padding: 6px 10px; border-radius: 8px;
-}
-.nav-link:hover { background: #f6f7f9; }
-.header__right { display: flex; gap: 16px; justify-content: flex-end; align-items: center; }
-.icon-link { display: inline-flex; align-items: center; gap: 8px; color: var(--text); text-decoration: none; font-weight: 500; }
-.icon { width: 22px; height: 22px; object-fit: contain; }
-.beanpay-icon {
-  width: 22px; height: 22px; border-radius: 50%; background:
-    conic-gradient(#f5b200 0 33%, #2e7d32 33% 66%, #e53935 66% 100%);
-  display: inline-block;
-}
-
-/* Layout */
-.layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 400px;
-  gap: 28px;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 24px;
-}
-.content {
-  min-width: 0; /* Fix for text overflow in grid */
-}
-
-/* Hero */
-.hero {
-  display: grid;
-  grid-template-columns: 48% 52%;
-  gap: 22px;
-  align-items: center;
-  padding: 8px 0 24px;
-  border-bottom: 1px solid var(--border);
-}
-.hero__image img {
-  width: 100%; height: auto; border-radius: var(--radius); object-fit: cover;
-}
-.hero__title {
-  font-size: 32px; font-weight: 800; margin: 0 0 8px; color: #fff;
-  background: var(--brand); display: inline-block; padding: 8px 12px; border-radius: 10px;
-}
-.hero__subtitle { color: var(--muted); margin: 6px 0 18px; }
-.price-row { display: flex; gap: 12px; align-items: baseline; margin-bottom: 8px; }
-.price-old { color: var(--muted); text-decoration: line-through; font-weight: 500; }
-.price-new { color: var(--danger); font-weight: 800; font-size: 20px; }
-
-.offer-info { color: var(--muted); margin: 10px 0 18px; }
-
-.btn {
-  display: inline-flex; align-items: center; justify-content: center;
-  padding: 12px 16px; border-radius: 12px; text-decoration: none; font-weight: 700;
-  transition: transform .08s ease, box-shadow .2s ease, background .2s ease;
-}
-.btn:hover { transform: translateY(-1px); }
-.btn:active { transform: translateY(0); }
-.btn-primary { background: #111; color: #fff; box-shadow: var(--shadow); }
-.btn-primary:hover { background: #000; }
-.btn-ghost { background: #f6f7f9; color: #111; }
-.btn-ghost:hover { background: #eef0f4; }
-
-/* Files */
-.files { padding: 24px 0; border-bottom: 1px solid var(--border); }
-.section-title { font-size: 20px; font-weight: 800; margin: 0 0 12px; }
-.file-card {
-  display: flex; align-items: center; justify-content: space-between;
-  border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 12px 14px; margin-bottom: 10px;
-}
-.file-info { display: flex; gap: 12px; align-items: baseline; }
-.file-name { font-weight: 600; }
-.file-size { color: var(--muted); }
-.section-headline { margin-top: 18px; }
-.section-h1 { font-size: 26px; font-weight: 800; margin: 0 0 6px; }
-.section-subtitle { color: var(--muted); margin: 0; }
-
-/* Argumentaire & bullets */
-.argumentaire, .sommaire, .business, .bonus, .audience, .warning {
-  padding: 24px 0; border-bottom: 1px solid var(--border);
-}
-.lead { color: #333; margin: 8px 0 14px; }
-.lead.strong { font-weight: 700; }
-.bullet-title { font-size: 18px; font-weight: 700; margin: 10px 0; }
-.bullets { margin: 10px 0 0; padding-left: 20px; }
-.bullets li { margin-bottom: 8px; }
-.two-col {
-  columns: 2; column-gap: 24px;
-}
-
-/* Summary blocks */
-.summary-block { margin-bottom: 16px; }
-.summary-block h4 { margin: 0 0 8px; font-size: 18px; font-weight: 700; }
-
-/* Right fixed card */
-.purchase-card {
-  position: relative;
-}
-.card {
-  position: sticky;
-  top: 86px; /* below header */
-  background: var(--card-bg);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow);
-  padding: 18px;
-}
-.card-title { font-size: 20px; font-weight: 800; margin: 0; }
-.card-subtitle { color: var(--muted); margin: 6px 0 14px; }
-.card-price { display: flex; gap: 10px; align-items: baseline; margin-bottom: 12px; }
-.card-price-old { color: var(--muted); text-decoration: line-through; font-weight: 500; }
-.card-price-new { color: var(--danger); font-weight: 800; font-size: 22px; }
-
-.countdown { margin: 12px 0 16px; }
-.countdown-label { color: var(--muted); font-size: 13px; }
-.countdown-grid {
-  display: grid; grid-auto-flow: column; gap: 8px; align-items: center; margin-top: 8px;
-}
-.cd-item { text-align: center; min-width: 64px; }
-.cd-number {
-  font-size: 22px; font-weight: 800; background: #f6f7f9; border-radius: 10px; padding: 8px 10px;
-}
-.cd-label { font-size: 12px; color: var(--muted); }
-.cd-sep { font-weight: 800; color: #aaa; }
-
-.btn-buy { width: 100%; margin-top: 8px; }
-
-.payments { margin-top: 14px; }
-.payments.small .payments__icons img { width: 28px; height: 18px; object-fit: contain; }
-.payments__label { display: inline-block; color: var(--muted); font-size: 12px; margin-bottom: 6px; }
-.payments__icons { display: inline-flex; gap: 10px; align-items: center; }
-.payments__icons img { width: 36px; height: 24px; object-fit: contain; }
-
-/* Footer */
-.footer {
-  border-top: 1px solid var(--border);
-  margin-top: 40px;
-  padding: 18px 24px;
-  background: #fff;
-}
-.footer__top {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  gap: 18px;
-  align-items: start;
-  margin-bottom: 12px;
-}
-.footer-brand { display: flex; align-items: center; gap: 8px; }
-.footer-logo { width: 28px; height: 28px; object-fit: contain; }
-.footer-title { font-weight: 800; }
-.footer-lang { margin-top: 8px; color: var(--muted); font-size: 14px; display: inline-flex; gap: 6px; align-items: center; }
-.caret { font-size: 10px; color: var(--muted); }
-
-.footer-heading { margin: 0 0 8px; font-size: 14px; font-weight: 700; }
-.footer-link { display: block; color: var(--text); text-decoration: none; margin-bottom: 6px; }
-.footer-link:hover { text-decoration: underline; }
-
-.footer__bottom { border-top: 1px dashed var(--border); padding-top: 12px; }
-.footer-disclaimer { color: var(--muted); font-size: 13px; text-align: center; margin: 0 0 10px; }
-.footer-meta { display: flex; justify-content: space-between; color: var(--muted); font-size: 12px; }
-
-/* Responsive */
-@media (max-width: 1024px) {
-  .layout { grid-template-columns: 1fr 360px; }
-  .hero { grid-template-columns: 1fr; }
-}
-@media (max-width: 768px) {
-  .layout { grid-template-columns: 1fr; }
-  .card { position: static; }
-  .footer__top { grid-template-columns: 1fr; }
-  .two-col { columns: 1; }
-}
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    .container {
+      max-width: 960px;
+      margin: auto;
+      padding: 20px;
+    }
+    .hero, .section {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+      margin-bottom: 30px;
+    }
+    .hero img {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+    h1, h2 {
+      color: #222;
+    }
+    .price {
+      font-size: 24px;
+      color: #e91e63;
+      margin: 15px 0;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    ul li {
+      margin-bottom: 10px;
+    }
+    .payment-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+    .payment-option {
+      flex: 1 1 120px;
+      background: #f1f1f1;
+      padding: 10px;
+      text-align: center;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .payment-option:hover {
+      background: #ddd;
+    }
+    .fixed-card {
+      position: fixed;
+      top: 100px;
+      right: 20px;
+      background: #fff;
+      border-left: 6px solid #4CAF50;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 220px;
+      z-index: 999;
+    }
+    .fixed-card h3 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+    #countdown {
+      font-size: 20px;
+      font-weight: bold;
+      color: #333;
+      margin: 10px 0;
+    }
+    .btn-buy-fixed {
+      background: #4CAF50;
+      color: white;
+      padding: 10px 16px;
+      border: none;
+      border-radius: 6px;
+      font-size: 15px;
+      cursor: pointer;
+      width: 100%;
+    }
+    @media (max-width: 768px) {
+      .fixed-card {
+        position: static;
+        width: 100%;
+        margin-bottom: 20px;
+      }
+    }
   </style>
-
 </head>
-
 <body>
-
-  <!-- Header -->
-  <header class="header">
-    <div class="header__left">
-      <img src="assets/gamestop-logo.png" alt="GameStop logo" class="logo" />
-      <span class="brand">GameStop</span>
+  <div class="container">
+    <div class="hero">
+      <img src="https://assets.cdn.chariow.com/cover_pictures/hvL61gmdXDYQGA36MBkUl8svujbtPS36C6qb0h8v.png" alt="Craies Scolaires">
+      <h1>Fabriquer des Craies Scolaires</h1>
+      <div class="price">10.000 FCFA</div>
     </div>
 
-    <nav class="header__nav">
-      <a href="#products" class="nav-link">Products</a>
-      <a href="#groups" class="nav-link">Groups</a>
-      <a href="#contact" class="nav-link">Contact</a>
-    </nav>
-
-    <div class="header__right">
-      <a href="#merchants" class="icon-link">
-        <img src="assets/merchants-icon.png" alt="" class="icon" />
-        <span>Merchants</span>
-      </a>
-      <a href="#beanpay" class="icon-link">
-        <span class="beanpay-icon"></span>
-        <span>BeanPay</span>
-      </a>
-    </div>
-  </header>
-
-  <!-- Main layout -->
-  <main class="layout">
-    <section class="content">
-
-      <!-- Hero -->
-      <section class="hero" id="products">
-        <div class="hero__image">
-          <img src="assets/chalk-hero.jpg" alt="Fabriquer des craies scolaires">
-        </div>
-
-        <div class="hero__text">
-          <h1 class="hero__title">Fabriquer des Craies Scolaires</h1>
-          <p class="hero__subtitle">Le guide complet pour débuter et réussir son activité rentable</p>
-
-          <div class="price-row">
-            <span class="price-old">19 000 FCFA</span>
-            <span class="price-new">10 000 FCFA</span>
-          </div>
-
-          <p class="offer-info">
-            L'offre se termine dans :
-            <span id="mirrorDays">00</span> jours :
-            <span id="mirrorHours">00</span> heures :
-            <span id="mirrorMinutes">00</span> minutes :
-            <span id="mirrorSeconds">00</span> secondes
-          </p>
-
-          <a href="#checkout" class="btn btn-primary">Acheter maintenant</a>
-
-          <div class="payments">
-            <span class="payments__label">Moyens de paiement disponibles</span>
-            <div class="payments__icons">
-              <img src="assets/visa.png" alt="Visa">
-              <img src="assets/mastercard.png" alt="Mastercard">
-              <img src="assets/mobile-money.png" alt="Mobile Money">
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Files -->
-      <section class="files">
-        <h3 class="section-title">Fichiers (2)</h3>
-        <div class="file-card">
-          <div class="file-info">
-            <span class="file-name">Ebook import chine stylise danimark</span>
-            <span class="file-size">391.94 KB</span>
-          </div>
-          <a class="btn btn-ghost" href="files/ebook-import-chine.pdf" download>Aucun aperçu</a>
-        </div>
-        <div class="file-card">
-          <div class="file-info">
-            <span class="file-name">ebook fabrication de craies</span>
-            <span class="file-size">416.65 KB</span>
-          </div>
-          <a class="btn btn-ghost" href="files/ebook-fabrication-craies.pdf" download>Aucun aperçu</a>
-        </div>
-
-        <div class="section-headline">
-          <h2 class="section-h1">Fabriquer des Craies Scolaires — Le Guide Complet</h2>
-          <p class="section-subtitle">Le guide complet pour maîtriser la fabrication de craies scolaires</p>
-        </div>
-      </section>
-
-      <!-- Argumentaire (body 3) -->
-      <section class="argumentaire">
-        <h3 class="section-title">Vous voulez apprendre une méthode professionnelle étape par étape, sans blabla inutile ?</h3>
-        <p class="lead">Cet ebook est votre raccourci vers une activité artisanale et industrielle à fort potentiel, que vous soyez débutant, entrepreneur, formateur ou passionné de fabrication.</p>
-        <h4 class="bullet-title">Pourquoi la fabrication de craies scolaires est une opportunité en or ?</h4>
-        <ul class="bullets">
-          <li>Demande constante (écoles, lycées, universités, centres de formation...)</li>
-          <li>Marché local souvent mal desservi = forte opportunité</li>
-          <li>Faible investissement initial, matériel simple</li>
-          <li>Matières premières facilement accessibles</li>
-          <li>Marges bénéficiaires attractives (jusqu’à 100 % par boîte)</li>
-          <li>Possibilité de diversifier (craies de couleur, marquage industriel, kits de démarrage...)</li>
-        </ul>
-      </section>
-
-      <!-- Sommaire (body 4) -->
-      <section class="sommaire">
-        <h3 class="section-title">Ce que vous allez apprendre dans cet ebook (et ce que les autres ne vous disent pas)</h3>
-
-        <div class="summary-block">
-          <h4>1. Comprendre et choisir le bon matériel</h4>
-          <ol>
-            <li>Études complètes sur les moules : modèles indiens, chinois, avantages/inconvénients</li>
-            <li>Comparatif des machines selon votre budget et le type de production souhaité</li>
-          </ol>
-        </div>
-
-        <div class="summary-block">
-          <h4>2. Maîtriser les intrants et les dosages</h4>
-          <ol>
-            <li>Liste complète des ingrédients obligatoires et facultatifs</li>
-            <li>Tableaux de formulation précis selon les quantités et la qualité</li>
-            <li>Fiche pratique de dosage pour 5 kg, 10 kg, 25 kg, 50 kg</li>
-            <li>Fournisseurs vérifiés sur Alibaba pour les matières premières</li>
-          </ol>
-        </div>
-
-        <div class="summary-block">
-          <h4>3. Les techniques de fabrication</h4>
-          <ol>
-            <li>Méthodes indienne, chinoise, européenne</li>
-            <li>Fabrication craies légères (scolaires) en usine</li>
-            <li>Fabrication craies lourdes (industrielles) en usine</li>
-            <li>Craies mixtes : formulation hybride pour maximiser durabilité et finesse</li>
-          </ol>
-        </div>
-      </section>
-
-      <!-- Emballages, Séchage, Business (body 5) -->
-      <section class="business">
-        <div class="summary-block">
-          <h4>4. Emballages et fournisseurs de boîtes de craies</h4>
-          <ol>
-            <li>Trouver le bon emballage, c'est aussi soigner son image de marque et protéger son produit</li>
-            <li>Choix du fournisseur de boîtes selon vos préférences et vos moyens</li>
-            <li>Fournisseurs locaux (Afrique de l'Ouest, Afrique Centrale) ou boîtes en carton ou plastique</li>
-            <li>Contacts et liens vérifiés de fournisseurs internationaux (via Alibaba et autres plateformes fiables)</li>
-          </ol>
-        </div>
-
-        <div class="summary-block">
-          <h4>5. Séchage et optimisation</h4>
-          <ol>
-            <li>Techniques de séchage au soleil ou avec appareils (avec avantages et limites)</li>
-            <li>Comment améliorer la qualité et la productivité selon votre environnement</li>
-          </ol>
-        </div>
-
-        <div class="summary-block">
-          <h4>6. Rentabilité & business model</h4>
-          <ol>
-            <li>Coût de production réel, prix de vente recommandé</li>
-            <li>Études de 3 cas concrets (Cameroun, Congo, Bénin) avec bénéfices nets estimés</li>
-            <li>Modèle de rentabilité des 300 boîtes/mois</li>
-            <li>Idée bonus : vendez aussi des kits de fabrication</li>
-          </ol>
-        </div>
-      </section>
-
-      <!-- Bonus (body 6) -->
-      <section class="bonus">
-        <h3 class="section-title">Bonus</h3>
-        <h4>Mini-guide : Comment acheter en toute sécurité sur Alibaba (machines, moules, fournitures)</h4>
-        <ul class="bullets">
-          <li>Apprenez à éviter les arnaques</li>
-          <li>Communiquer efficacement avec les fournisseurs</li>
-          <li>Utiliser la protection acheteur d'Alibaba à votre avantage</li>
-        </ul>
-
-        <h4>Ce que vous allez gagner concrètement en achetant ce guide :</h4>
-        <ul class="bullets">
-          <li>Une maîtrise claire, pratique et technique de la fabrication de craies</li>
-          <li>Un modèle de production reproductible où que vous soyez</li>
-          <li>Une compréhension approfondie des notions de science expérimentale</li>
-          <li>Un accès à des fournisseurs fiables, et à des ratios de formulation professionnels</li>
-          <li>Un savoir-faire valorisable dans toute l'Afrique francophone</li>
-        </ul>
-      </section>
-
-      <!-- Public cible (body 7) -->
-      <section class="audience">
-        <h3 class="section-title">À qui s'adresse cet ebook ?</h3>
-        <ul class="bullets two-col">
-          <li>Aux entrepreneurs en reconversion</li>
-          <li>Aux artisans et formateurs techniques</li>
-          <li>Aux enseignants ou responsables d'école</li>
-          <li>Aux jeunes porteurs de projet sans gros capital</li>
-          <li>A toute personne voulant apprendre une compétence utile et rentable</li>
-        </ul>
-
-        <div class="cta-block">
-          <p class="cta-line">Téléchargez le guide maintenant et lancez votre production de craies scolaires en moins de 7 jours !</p>
-          <p class="cta-price">Prix spécial de lancement : <strong>5.000 FCFA</strong> <span class="muted">(au lieu de 10.000 FCFA)</span></p>
-          <p class="cta-info">Paiement 100 % sécurisé | Accès immédiat au format PDF</p>
-          <a href="#checkout" class="btn btn-primary">Acheter maintenant</a>
-        </div>
-      </section>
-
-      <!-- Avertissement final (body 8) -->
-      <section class="warning">
-        <h3 class="section-title">Attention :</h3>
-        <p class="lead strong">Ce guide n’est pas un simple document théorique.</p>
-        <p>C’est un manuel technique et stratégique, conçu par un expert du secteur, pour des résultats concrets.</p>
-      </section>
-    </section>
-
-    <!-- Right: fixed purchase card -->
-    <aside class="purchase-card" id="checkout">
-      <div class="card">
-        <h3 class="card-title">Fabriquer des Craies Scolaires</h3>
-        <p class="card-subtitle">Le guide complet pour démarrer et réussir</p>
-
-        <div class="card-price">
-          <span class="card-price-old">19 000 FCFA</span>
-          <span class="card-price-new">10 000 FCFA</span>
-        </div>
-
-        <div class="countdown">
-          <span class="countdown-label">L'offre se termine dans :</span>
-          <div class="countdown-grid">
-            <div class="cd-item">
-              <div id="days" class="cd-number">00</div>
-              <div class="cd-label">jours</div>
-            </div>
-            <div class="cd-sep">:</div>
-            <div class="cd-item">
-              <div id="hours" class="cd-number">00</div>
-              <div class="cd-label">heures</div>
-            </div>
-            <div class="cd-sep">:</div>
-            <div class="cd-item">
-              <div id="minutes" class="cd-number">00</div>
-              <div class="cd-label">minutes</div>
-            </div>
-            <div class="cd-sep">:</div>
-            <div class="cd-item">
-              <div id="seconds" class="cd-number">00</div>
-              <div class="cd-label">secondes</div>
-            </div>
-          </div>
-        </div>
-
-        <a href="#" class="btn btn-primary btn-buy">Acheter maintenant</a>
-
-        <div class="payments small">
-          <span class="payments__label">Moyens de paiement</span>
-          <div class="payments__icons">
-            <img src="assets/visa.png" alt="Visa" />
-            <img src="assets/mastercard.png" alt="Mastercard" />
-            <img src="assets/mobile-money.png" alt="Mobile Money" />
-          </div>
-        </div>
-      </div>
-    </aside>
-  </main>
-
-  <!-- Footer (Danimark Shop) -->
-  <footer class="footer">
-    <div class="footer__top">
-      <div class="footer__col">
-        <div class="footer-brand">
-          <img src="assets/danimark-logo.png" alt="Danimark Shop" class="footer-logo" />
-          <span class="footer-title">Danimark Shop</span>
-        </div>
-        <div class="footer-lang">
-          Français
-          <span class="caret">▼</span>
-        </div>
-      </div>
-
-      <div class="footer__col center">
-        <h4 class="footer-heading">Liens</h4>
-        <a href="#" class="footer-link">Mes achats</a>
-      </div>
-
-      <div class="footer__col right">
-        <h4 class="footer-heading">Légales</h4>
-        <a href="#" class="footer-link">Mentions légales</a>
-        <a href="#" class="footer-link">Conditions d'utilisation</a>
-        <a href="#" class="footer-link">Politique de confidentialité</a>
-      </div>
+    <div class="section">
+      <h2>Pourquoi ce guide est une opportunité en or ?</h2>
+      <ul>
+        <li>Marché local et demande constante</li>
+        <li>Faible investissement de départ</li>
+        <li>Matières premières accessibles</li>
+        <li>Processus simple et automatisable</li>
+        <li>Rentabilité élevée</li>
+      </ul>
     </div>
 
-    <div class="footer__bottom">
-      <p class="footer-disclaimer">
-        Ce site n'est en aucun cas affilié à Facebook ou Meta. Nous utilisons la publicité pour promouvoir nos contenus et produits/services
-        auprès du public plus large. Les informations fournies sur ce site sont uniquement à but informatif et ne constituent pas un conseil
-        professionnel ou financier.
-      </p>
-      <div class="footer-meta">
-        <span>Danimark Shop © 2023. All rights reserved.</span>
-        <span>Powered by Cheelia</span>
+    <div class="section">
+      <h2>Ce que vous allez apprendre</h2>
+      <ul>
+        <li>Choix du matériel et des machines</li>
+        <li>Formules et dosages précis</li>
+        <li>Techniques de fabrication et conditionnement</li>
+        <li>Fournisseurs d’emballages et machines</li>
+        <li>Business model et rentabilité</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Options de Paiement</h2>
+      <div class="payment-options">
+        <div class="payment-option">Orange Money</div>
+        <div class="payment-option">Moov Money</div>
+        <div class="payment-option">MTN Mobile Money</div>
+        <div class="payment-option">Wave</div>
+        <div class="payment-option">PayPal</div>
+        <div class="payment-option">Carte Bancaire</div>
       </div>
     </div>
-  </footer>
+  </div>
 
-  <script src="script.js"></script>
-</body>
-</html>
+  <!-- Carte fixe à droite -->
+  <div class="fixed-card">
+    <h3>⏳ Temps restant</h3>
+    <div id="countdown">Chargement...</div>
+    <button class="btn-buy-fixed" onclick="alert('https://me.fedapay.com/danimarkelearning')">Acheter maintenant</button>
+  </div>
 
-  <!-- ====== JAVASCRIPT EXACTEMENT COMME DONNÉ ====== -->
   <script>
-// Countdown: set a target end date/time (local to user)
-const TARGET_DATE = (() => {
-  // Example: 3 days from now; replace by a real fixed date if needed
-  const d = new Date();
-  d.setDate(d.getDate() + 3);
-  d.setHours(d.getHours() + 6); // adjust to taste
-  return d;
-})();
+    const now = new Date();
+    const target = new Date(now.getTime() + (5 * 60 + 23) * 60 * 1000);
 
-function updateCountdown() {
-  const now = new Date().getTime();
-  const distance = TARGET_DATE.getTime() - now;
+    function updateCountdown() {
+      const current = new Date();
+      const diff = target - current;
 
-  let days = 0, hours = 0, minutes = 0, seconds = 0;
+      if (diff <= 0) {
+        document.getElementById("countdown").innerText = "⏰ Temps écoulé !";
+        alert("⏰ Le délai est terminé !");
+        return;
+      }
 
-  if (distance > 0) {
-    days = Math.floor(distance / (1000 * 60 * 60 * 24));
-    hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-    minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-    seconds = Math.floor((distance % (1000 * 60)) / 1000);
-  }
+      const hours = Math.floor(diff / (1000 * 60 * 60));
+      const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((diff % (1000 * 60)) / 1000);
 
-  // Fixed card
-  setText('days', pad(days));
-  setText('hours', pad(hours));
-  setText('minutes', pad(minutes));
-  setText('seconds', pad(seconds));
+      document.getElementById("countdown").innerText =
+        `${hours}h ${minutes}min ${seconds}s`;
+    }
 
-  // Mirror in hero paragraph
-  setText('mirrorDays', pad(days));
-  setText('mirrorHours', pad(hours));
-  setText('mirrorMinutes', pad(minutes));
-  setText('mirrorSeconds', pad(seconds));
-}
-
-function setText(id, text) {
-  const el = document.getElementById(id);
-  if (el) el.textContent = text;
-}
-
-function pad(n) {
-  return String(n).padStart(2, '0');
-}
-
-updateCountdown();
-setInterval(updateCountdown, 1000);
-
-// Buy button behavior (placeholder)
-document.querySelectorAll('.btn-buy, .hero .btn-primary').forEach(btn => {
-  btn.addEventListener('click', (e) => {
-    e.preventDefault();
-    // Replace with your checkout flow (BeanPay, MM, etc.)
-    alert('Redirection vers la page de paiement...');
-  });
-});
+    setInterval(updateCountdown, 1000);
   </script>
-
 </body>
 </html>
